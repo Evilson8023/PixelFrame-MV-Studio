@@ -1,0 +1,6 @@
+{
+  "name": "PixelFrame MV Studio",
+  "description": "Code-driven pixel-art music video workbench with AI emotion & story analysis, real-time procedural scenes, custom keyframe transitions, and particle lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
